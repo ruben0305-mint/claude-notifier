@@ -12,11 +12,11 @@ Claude Code can spend minutes working while your terminal is in another window. 
 
 ```text
 ┌───────────────┐   JSON/stdin   ┌─────────────────┐   native command   ┌─────────────┐
-│ Claude Code   │ ────────────▶  │ claude-notifier │ ────────────────▶ │ OS desktop  │
+│ Claude Code   │ ────────────▶ │ claude-notifier │ ────────────────▶  │ OS desktop  │
 │ Stop/Notify   │                │ parse + route   │                    │ notification│
 └───────────────┘                └─────────────────┘                    └─────────────┘
-                                        │
-                                        └── critical alert once at ≤ 5%
+                                         │
+                                         └── critical alert once at ≤ 5%
 ```
 
 ## Features
